@@ -60,7 +60,7 @@ Construído a partir de uma planilha de respostas de pesquisa. As medidas DAX ca
 
 
 ### 3. Soluções tecnológicas
-Time que cria soluções tecnológicas. Os dados foram baixados em JSON do banco de dados e organizados em tabelas de ativações, eventos e soluções, relacionadas entre si no modelo.
+Time que cria soluções tecnológicas. Os dados foram baixados em JSON do banco de dados e organizados em tabelas de eventos e soluções, relacionadas entre si no modelo.
 <img width="1280" height="720" alt="página4 (2)" src="https://github.com/user-attachments/assets/0857c3ce-1d8a-44d3-b9f0-9bcd84b431fb" />
 <img width="1280" height="720" alt="página5" src="https://github.com/user-attachments/assets/9628b806-975b-4fcf-ac9f-c4b68b0c76cf" />
 
@@ -68,7 +68,7 @@ Time que cria soluções tecnológicas. Os dados foram baixados em JSON do banco
 ### 4 e 5. Produtos digitais (sites)
 Dois times com produtos digitais, cada um com **dois dashboards**:
 - **Engajamento:** audiência, consumo de conteúdo e canais de aquisição, com dados do Google Analytics 4.
-- **Consultorias** (produto A) e **radar de tendências tecnológicas** (produto B): dados de planilhas Excel sobre o que cada time mapeia e entrega.
+- **Consultorias** (produto A) e **mapeamento de tecnologias** (produto B): dados de planilhas Excel sobre o que cada time mapeia e entrega.
 <img width="1280" height="720" alt="pagina6" src="https://github.com/user-attachments/assets/499840b0-2fb4-4c6b-991e-3632de13cdf1" />
 <img width="1280" height="720" alt="pagina7" src="https://github.com/user-attachments/assets/d5af7317-d588-43d7-8462-243786957bbe" />
 <img width="1280" height="720" alt="pagina8" src="https://github.com/user-attachments/assets/7cd6ab13-db80-4f42-a2d1-fe3851010b4c" />
@@ -94,7 +94,6 @@ Iniciativas mapeadas e elegíveis, quantidade por ano e valor estimado de benef�
 - Modelagem no Power BI em **esquema estrela**, com tabelas de dimensões e relacionamentos.
 - Criação de **medidas DAX** reutilizáveis (volumes, taxas, comparativos entre períodos, NPS).
 - Prototipação dos layouts no **Figma** e implementação no Power BI, com *slicers* e navegação entre páginas.
-- Trabalho em ciclo **ágil (Scrum)**, com entregas incrementais e validação com os times.
 
 ---
 
