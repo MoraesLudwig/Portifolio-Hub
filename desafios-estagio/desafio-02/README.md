@@ -50,23 +50,40 @@ Cada time da área de tecnologia tem produtos, serviços ou iniciativas diferent
 
 ### 1. Eventos do espaço
 Os dados vieram do Microsoft Bookings, exportados em três arquivos TSV. Um script em Python consolidou os arquivos em um único CSV, tratando o conteúdo das reservas. Houve uma regra de negócio importante: algumas reservas feitas no mesmo dia, com o mesmo nome de evento e horários próximos, eram **o mesmo evento dividido em várias reservas**, e precisaram ser deduplicadas para não inflar a contagem.
+<img width="1280" height="720" alt="pagina1 (1)" src="https://github.com/user-attachments/assets/e341b8fe-bfcd-493a-be83-efe2d2129f01" />
+<img width="1280" height="720" alt="pagina2 (1)" src="https://github.com/user-attachments/assets/e8508171-8e0a-4f4e-ac4d-fa30f6ce19b3" />
+
 
 ### 2. NPS do espaço
 Construído a partir de uma planilha de respostas de pesquisa. As medidas DAX calculam o NPS e permitem comparar períodos, mesmo com poucas respostas em alguns deles.
+<img width="1280" height="720" alt="pagina3" src="https://github.com/user-attachments/assets/0be28900-26b5-41cc-8cb0-d6af769ca1fb" />
+
 
 ### 3. Soluções tecnológicas
 Time que cria soluções tecnológicas. Os dados foram baixados em JSON do banco de dados e organizados em tabelas de ativações, eventos e soluções, relacionadas entre si no modelo.
+<img width="1280" height="720" alt="página4 (2)" src="https://github.com/user-attachments/assets/0857c3ce-1d8a-44d3-b9f0-9bcd84b431fb" />
+<img width="1280" height="720" alt="página5" src="https://github.com/user-attachments/assets/9628b806-975b-4fcf-ac9f-c4b68b0c76cf" />
+
 
 ### 4 e 5. Produtos digitais (sites)
 Dois times com produtos digitais, cada um com **dois dashboards**:
 - **Engajamento:** audiência, consumo de conteúdo e canais de aquisição, com dados do Google Analytics 4.
 - **Consultorias** (produto A) e **radar de tendências tecnológicas** (produto B): dados de planilhas Excel sobre o que cada time mapeia e entrega.
+<img width="1280" height="720" alt="pagina6" src="https://github.com/user-attachments/assets/499840b0-2fb4-4c6b-991e-3632de13cdf1" />
+<img width="1280" height="720" alt="pagina7" src="https://github.com/user-attachments/assets/d5af7317-d588-43d7-8462-243786957bbe" />
+<img width="1280" height="720" alt="pagina8" src="https://github.com/user-attachments/assets/7cd6ab13-db80-4f42-a2d1-fe3851010b4c" />
+<img width="1280" height="720" alt="pagina9" src="https://github.com/user-attachments/assets/864f6c3c-0037-43c4-bd86-a2f19f0baad0" />
+
 
 ### 6. Produtos registrados
 Visão do portfólio de produtos: status, tipo e quantidade por ano, a partir de uma planilha Excel.
+<img width="1280" height="720" alt="pagina10" src="https://github.com/user-attachments/assets/b4021f88-0e73-457c-8b6f-58fad5503482" />
+
 
 ### 7. Iniciativas mapeadas
 Iniciativas mapeadas e elegíveis, quantidade por ano e valor estimado de benefício associado, também a partir de planilha Excel.
+<img width="1280" height="720" alt="pagina11" src="https://github.com/user-attachments/assets/1edf9c14-1cf0-40b7-bf41-f6d560a57629" />
+
 
 ---
 
@@ -110,4 +127,4 @@ Modelagem de dados · DAX · ETL com Python · Integração de múltiplas fontes
 ## Autora
 
 **Gabriela** · Ciência da Computação (CEUB) · Análise de dados
-[LinkedIn](COLE_AQUI) · [Portfólio](COLE_AQUI)
+[LinkedIn]((https://www.linkedin.com/in/gabrielamoraesludwig)) · [Portfólio](https://preview--analytics-crafted-profile.lovable.app/)
