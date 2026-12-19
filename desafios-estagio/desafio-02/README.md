@@ -127,4 +127,4 @@ Modelagem de dados · DAX · ETL com Python · Integração de múltiplas fontes
 ## Autora
 
 **Gabriela** · Ciência da Computação (CEUB) · Análise de dados
-[LinkedIn]((https://www.linkedin.com/in/gabrielamoraesludwig)) · [Portfólio](https://preview--analytics-crafted-profile.lovable.app/)
+[LinkedIn](https://www.linkedin.com/in/gabrielamoraesludwig) · [Portfólio](https://preview--analytics-crafted-profile.lovable.app/)
